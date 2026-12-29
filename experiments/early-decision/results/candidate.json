@@ -1,0 +1,27 @@
+{
+  "stages": [
+    {
+      "k": 1,
+      "bias": -3.8610434317132056,
+      "depth": 0.09496932906772493,
+      "tide": 2.9659693703313916,
+      "n_fit": 959,
+      "positives": 392
+    },
+    {
+      "k": 7,
+      "bias": -6.863030852427083,
+      "depth": 0.5001864655831189,
+      "tide": 3.5326532426882546,
+      "n_fit": 538,
+      "positives": 182
+    }
+  ],
+  "thresholds": [
+    -2.7371822024999997,
+    -0.6302221925
+  ],
+  "max_seconds": 480,
+  "penalty": 0.6931471805599453,
+  "method": "OLS rise, first and seventh new readings, blended cutoffs"
+}

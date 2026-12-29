@@ -1,0 +1,10 @@
+group,scope,n,avg_earlier_s,median_earlier_s,old_remaining_s,new_remaining_s,extra_wait_s,avg_gain_s,median_gain_s,more,same,less
+all,both_alerted,128,160.797,180.0,345.859,450.047,56.609,104.188,180.0,100,1,27
+all,both_timely,84,147.536,180.0,597.548,722.833,22.25,125.286,180.0,68,1,15
+tidal,both_alerted,95,144.653,180,489.811,629.568,4.895,139.758,180,81,1,13
+tidal,both_timely,72,141.264,180.0,666.306,807.5,0.069,141.194,180.0,61,1,10
+non_tidal,both_alerted,33,207.273,240,-68.545,-66.758,205.485,1.788,79,19,0,14
+non_tidal,both_timely,12,185.167,240.0,185,214.833,155.333,29.833,191.0,7,0,5
+historic_fast,both_alerted,12,259.833,240.0,-170.333,-114.667,204.167,55.667,154.5,8,0,4
+historic_fast,both_timely,4,240,240.0,7,-108,355,-115,-25.5,2,0,2
+fast_event,both_alerted,20,218.9,240.0,-218.5,-238.95,239.35,-20.45,44.5,11,0,9

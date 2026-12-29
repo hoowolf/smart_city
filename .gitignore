@@ -12,3 +12,12 @@ nyc/sep21.csv
 external/flood.npy
 
 nyc/prospective/runs/
+
+# Keep detailed FloodNet experiment exports local
+/experiments/early-decision/comparison/decisions.csv
+/experiments/early-decision/results/decisions.csv
+/experiments/time-budget/results/alerts_base.csv
+/experiments/time-budget/results/alerts_extra.csv
+/experiments/time-budget/results/events.csv
+/experiments/time-budget/results/scores.csv
+/experiments/time-budget/results/stations.csv

@@ -1,0 +1,67 @@
+{
+  "sources": {
+    "events.csv": "3e199d082a296f2e7c5ca23c4f4efcac988563ab1740ac5d3d62b85e8e3ad34e",
+    "sites.csv": "54e3d03adc7b001557f353fb111e877036628a1334703d5e64060f289c8a77e9"
+  },
+  "folds": {
+    "2024H2": [
+      "2023-07-01",
+      "2024-01-01",
+      "2024-07-01",
+      "2025-01-01"
+    ],
+    "2025H1": [
+      "2024-01-01",
+      "2024-07-01",
+      "2025-01-01",
+      "2025-07-01"
+    ],
+    "2025H2": [
+      "2024-07-01",
+      "2025-01-01",
+      "2025-07-01",
+      "2026-01-01"
+    ],
+    "prior": [
+      "2025-01-01",
+      "2025-07-01",
+      "2026-01-01",
+      "2026-07-01"
+    ],
+    "main": [
+      "2025-07-01",
+      "2026-01-01",
+      "2026-07-01",
+      "2027-01-01"
+    ]
+  },
+  "python": "3.14.10",
+  "numpy": "2.5.5",
+  "scipy": "1.18.1",
+  "sklearn": "1.10.0",
+  "seed": 42,
+  "bootstrap_seed": 20261228,
+  "drop": {
+    "no_trend": [
+      "growth",
+      "last_rate",
+      "log_projection",
+      "clipped_growth",
+      "drawdown"
+    ],
+    "no_height": [
+      "height"
+    ],
+    "no_recent": [
+      "recent_fraction"
+    ],
+    "no_long": [
+      "log_count",
+      "upgrade_fraction",
+      "peak_mean"
+    ]
+  },
+  "reference": "station",
+  "archived_metric_rows": 96,
+  "archived_event_fields": 21952
+}
